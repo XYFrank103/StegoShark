@@ -44,7 +44,7 @@ Run:
 python main.py
 ```
 ## Homepage
-https://xyfrank103.github.io/StegoShark-Web/
+This is the official web portal for the StegoShark application: [Homepage](https://xyfrank103.github.io/StegoShark-Web/)
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
